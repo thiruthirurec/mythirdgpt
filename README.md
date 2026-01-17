@@ -1,2 +1,1 @@
-# mythirdgpt
-mythirdgpt deployment
+# basic_app_template
